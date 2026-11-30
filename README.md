@@ -29,7 +29,7 @@ A formal **Knowledge Representation & Reasoning (KRR)** web application that con
 Requires **Python 3.12+** (uses only the Python standard library — no `pip install` needed).
 
 ```powershell
-cd C:\Users\Admin\.gemini\antigravity\scratch\cyber-krr-threat-detector
+cd C:\cyber-krr-threat-detector
 python app.py
 ```
 
